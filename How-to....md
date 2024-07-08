@@ -45,5 +45,8 @@ To put a command to that list you have two options:
 <br>After the change you just need to execute the ``/(b)pat reload`` command and everything should be done!
 <br>
 <br>If you loose track of which commands you have added and not, don't worry. PAT tab-completes only possible commands but even if that doesn't do the job, you can always keep track of your current list by using the ``/(b)pat ls`` command.
+<br><br><br>
 
-
+## Block or whitelist commands only on specific servers
+Yes you heard right. You can set an entirely seperate list for one specific server and how to use it is very simple as well!
+<br>
