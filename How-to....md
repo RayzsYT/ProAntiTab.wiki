@@ -41,8 +41,8 @@ To put a command to that list you have two options:
 <br>You can also clear the whole list with ``/(b)pat clear``. This empties the entire list.
 <br>
 <br>**Option 2:** 
-<br>You just add more lines in that file write the commands in there yourself.
-<br>After your change you simply need to execute the ``/(b)pat reload`` command and everything should be done!
+<br>You just add more lines and write the commands in that file yourself.
+<br>After the change you just need to execute the ``/(b)pat reload`` command and everything should be done!
 <br>
 <br>If you loose track of which commands you have added and not, don't worry. PAT tab-completes only possible commands but even if that doesn't do the job, you can always keep track of your current list by using the ``/(b)pat ls`` command.
 
