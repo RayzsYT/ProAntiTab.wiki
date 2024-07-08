@@ -7,7 +7,7 @@ It might sound weird but ProAntiTab is trying to be as user-friendly as it possi
 <br><br><br>
 # Block or whitelist commands?
 <br>In the config.yml of ProAntiTab is an option called _"turn-blacklist-to-whitelist"_ that is enabled by default.
-<br>When this option is enabled, the general-list of PAT is considered to be a whitelist now. That means that every other command is therefore blocked.
+<br>When this option is enabled, the general-list of PAT is acting like as a whitelist. That means that every other command is therefore blocked.
 <br>If this option is disabled, every command is accessable and tab-able except for those commands that are in the general-list.
 <br>I call these two scenarios the BLACKLIST and WHITELIST mode.
 <br>Here to sum it up:
