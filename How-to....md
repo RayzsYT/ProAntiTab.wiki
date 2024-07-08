@@ -1,5 +1,5 @@
 # Introduction
-It might sound weird but ProAntiTab is trying to be as user-friendly as it possibly could.
+It might sound weird but ProAntiTab tries to be as user-friendly as it possibly can.
 <br>I know that the amount of commands and possebilities might frighten or confuse the one or another server owner and this is quite understandable.
 <br><br>"_Who wouldn't be? It's much to learn after all!_"
 <br>Well, it's actually pretty easy and self-explainable after some time!
