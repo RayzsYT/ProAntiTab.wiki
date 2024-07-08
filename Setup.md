@@ -1,4 +1,4 @@
-# Only Bukkit/Spigot
+# Only Spigot
 
 **Step 1**
 <br>
@@ -8,6 +8,8 @@ Install ProAntiTab on your Spigot server.
 **Step 2**
 <br>
 Start your server and eveything is done! ^^
+
+# Proxy & Spigot (e.g.: Bungeecord & Spigot)
 
 **Step 1**
 <br>
