@@ -1,3 +1,5 @@
+# Proxy & Server (Bungeecord/Velocity & Spigot)
+
 **Step 1**
 <br>
 Install ProAntiTab on all servers. That includes your proxy and all backend servers.
