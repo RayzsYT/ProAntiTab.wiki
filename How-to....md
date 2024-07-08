@@ -68,11 +68,19 @@ global:
 <br>Therefore it's like in the previous explained topic "_[block or whitelist commands](https://github.com/RayzsYT/ProAntiTab/wiki/How-to...#block-or-whitelist-commands)_" just with the difference that there is a server name above that list which seperates the list for each of these servers.
 <br><br>That would lead to following outcome:
 <br>If the player is on the server **faction-1**:
-<br>The player would only be able to execute the **/kit** and **/hub** command.
+<br>The player would only be able to execute the **/kit** and **/hub** command. (depends which mode is being used)
 <br><br>If the player is on the server **lobby-1** or **lobby-2**:
-<br>The player would only be able to execute the **/spawn** and **/hub** command.
+<br>The player would only be able to execute the **/spawn** and **/hub** command. (depends which mode is being used)
 <br><br>As you already noticed, both servers do have the **/hub** command, even though it's not in the list.
-<br>ProAntiTab merges the commands of the general-list with the list of the server-lists, but there are exceptions!
+<br>ProAntiTab merges the commands of the general-list with the list of the server-lists, but there are exceptions.
+
+<br><br>The ways to manage this list of commands is quite similar to the commands for adding general-commands with only one tiny difference.
+<br>The command itself stays the same just with two more words.
+<br>So it transforms from ``/bpat add (command)`` into ``/bpat serv add (server) (command)``.
+<br><br>
+If you have multiple-servers with the server starting point in the names for example ``lobby-1`` and ``lobby-233``, you can simply put a ``*`` at the part where the server names begings to change. For example ``lobby-*``.
+<br>Another example with server names like ``CB01``, ``CB02`` etc. It would be ``CB*`` or ``CB0*`` then.
+<br>Simple, right? ^^
 
 ### Exclude general-listed commands from specific servers
 You might have noticed the section ``ignored-servers`` in the storage.yml that looks like this:
@@ -101,6 +109,6 @@ global:
 ```
 
 <br><br>If the player is on the server **lobby-1** or **lobby-2**:
-<br>The player would only be able to execute the **/spawn** and **/hub** command.
+<br>The player would only be able to execute the **/spawn** and **/hub** command. (depends which mode is being used)
 <br><br>If the player is on the server **auth-1** or **auth-2**:
-<br>The player would only be able to execute the **/login** and **/register** command.
+<br>The player would only be able to execute the **/login** and **/register** command. (depends which mode is being used)
