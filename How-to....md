@@ -17,7 +17,7 @@ false: BLACKLIST mode
 ```
 Knowing that we can go to the next step.
 
-<br>In your ProAntiTab folder you'll find a file called _"storage.yml"_ where all your commands, groups and other information are saved in there.
+<br>In your ProAntiTab folder you'll find a file called _"storage.yml"_ where all your commands, groups and other information are stored.
 <br>Depending on if you open the on your proxy or on your backend server, the file might be bigger or smaller.
 <br>But what both lists have similar is the general-list which looks like this.
 ```yaml
