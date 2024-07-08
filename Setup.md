@@ -1,11 +1,20 @@
-# Proxy & Server (Bungeecord/Velocity & Spigot)
+# Only Bukkit/Spigot
+
+**Step 1**
+<br>
+Install ProAntiTab on your Spigot server.
+<br>For that, you need to put the ProAntiTab jar-file in the _"plugins"_ folder of your server. 
+<br><br>
+**Step 2**
+<br>
+Start your server and eveything is done! ^^
 
 **Step 1**
 <br>
 Install ProAntiTab on all servers. That includes your proxy and all backend servers.
 <br>Your backend servers are all of your Spigot servers that are connected with your proxy.
 <br>The proxy can be your Bungeecord, Waterfall, or your Velocity server. Depends on the system you use to connect your backend servers.
-<br>**In short:** You load ProAntiTab in the plugins folders of all your servers. 
+<br><br>**In short:** You put the ProAntiTab jar-file in the _"plugins"_ folders of all your servers. 
 <br><br>
 **Step 2**
 <br>
