@@ -6,7 +6,7 @@ Install ProAntiTab on your Spigot server.
 <br>For that, you need to put the ProAntiTab jar-file in the _"plugins"_ folder of your server. 
 <br><br>
 **Step 2**
-<br>
+<br><br><br>
 Start your server and eveything is done! ^^
 
 # Proxy & Spigot (e.g.: Bungeecord & Spigot)
