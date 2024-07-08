@@ -49,4 +49,57 @@ To put a command to that list you have two options:
 
 ## Block or whitelist commands only on specific servers
 Yes you heard right. You can set an entirely seperate list for one specific server and how to use it is very simple as well!
-<br>
+<br><br>
+In your _storage.yml_ file of your proxy server is a part that looks pretty much like this:
+```yaml
+global:
+  commands:
+    - hub
+  servers:
+    lobby-*:
+      commands:
+        - spawn
+    faction-1:
+      commands:
+        - kit
+```...but what does that mean?
+<br><br>To explain it very simply. Think of each of these commands in there as an entire general-list just for this one specific server.
+<br>Therefore it's like in the previous explained topic "_[block or whitelist commands](https://github.com/RayzsYT/ProAntiTab/wiki/How-to...#block-or-whitelist-commands)_" just with the difference that there is a server name above that list which seperates the list for each of these servers.
+<br><br>That would lead to following outcome:
+<br>If the player is on the server **faction-1**:
+<br>The player would only be able to execute the **/kit** and **/hub** command.
+<br><br>If the player is on the server **lobby-1** or **lobby-2**:
+<br>The player would only be able to execute the **/spawn** and **/hub** command.
+<br><br>As you already noticed, both servers do have the **/hub** command, even though it's not in the list.
+<br>ProAntiTab merges the commands of the general-list with the list of the server-lists, but there are exceptions!
+
+### Exclude general-listed commands from specific servers
+You might have noticed the section ``ignored-servers`` in the storage.yml that looks like this:
+```yaml
+  ignored-servers:
+    - auth-*
+```
+<br>Normally the commands for the specific servers merges with the list of commands of the general-list, except for those servers that are listed in the ``ignored-servers`` list.
+<br>Servers listed in there will only have the commands that are listed for them in the server-specific commands-list.
+<br>Here's an example:
+
+```yaml
+global:
+  commands:
+    - hub
+  ignored-servers:
+    - auth-*
+  servers:
+    lobby-*:
+      commands:
+        - spawn
+    auth-*:
+      commands:
+        - login
+        - register
+```
+
+<br><br>If the player is on the server **lobby-1** or **lobby-2**:
+<br>The player would only be able to execute the **/spawn** and **/hub** command.
+<br><br>If the player is on the server **auth-1** or **auth-2**:
+<br>The player would only be able to execute the **/login** and **/register** command.
