@@ -62,7 +62,8 @@ global:
     faction-1:
       commands:
         - kit
-```...but what does that mean?
+```
+...but what does that mean?
 <br><br>To explain it very simply. Think of each of these commands in there as an entire general-list just for this one specific server.
 <br>Therefore it's like in the previous explained topic "_[block or whitelist commands](https://github.com/RayzsYT/ProAntiTab/wiki/How-to...#block-or-whitelist-commands)_" just with the difference that there is a server name above that list which seperates the list for each of these servers.
 <br><br>That would lead to following outcome:
