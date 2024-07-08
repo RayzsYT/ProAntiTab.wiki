@@ -2,7 +2,7 @@
 It might sound weird but ProAntiTab tries to be as user-friendly as it possibly can.
 <br>I know that the amount of commands and possebilities might frighten or confuse the one or another server owner and this is quite understandable.
 <br><br>"_Who wouldn't be? It's much to learn after all!_"
-<br>Well, it's actually pretty easy and self-explainable after some time!
+<br>Well, it's actually pretty easy and self-explainable once it's understood!
 <br>Allow me to explain to you how my plugin can be used and how you can customize it to your personal liking! ^^
 <br><br><br>
 # Block or whitelist commands?
