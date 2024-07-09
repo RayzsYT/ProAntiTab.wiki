@@ -108,7 +108,7 @@ global:
         - register
 ```
 
-<br><br>If the player is on the server **lobby-1** or **lobby-2**:
+<br>If the player is on the server **lobby-1** or **lobby-2**:
 <br>The player would only be able to execute the **/spawn** and **/hub** command. (depends which mode is being used)
 <br><br>If the player is on the server **auth-1** or **auth-2**:
 <br>The player would only be able to execute the **/login** and **/register** command. (depends which mode is being used)
