@@ -74,11 +74,11 @@ global:
 <br><br>As you already noticed, both servers do have the **/hub** command, even though it's not in the list.
 <br>ProAntiTab merges the commands of the general-list with the list of the server-lists, but there are exceptions.
 
-<br><br>The ways to manage this list of commands is quite similar to the commands for adding general-commands with only one tiny difference.
+<br>The way to edit this list of commands is quite similar to way how to edit the general-list of commands.
 <br>The command itself stays the same just with two more words.
 <br>So it transforms from ``/bpat add (command)`` into ``/bpat serv add (server) (command)``.
 <br><br>
-If you have multiple-servers with the server starting point in the names for example ``lobby-1`` and ``lobby-233``, you can simply put a ``*`` at the part where the server names begings to change. For example ``lobby-*``.
+If you have multiple-servers with the same starting point, let's say ``lobby-1`` and ``lobby-233``, you can simply put a ``*`` at the part where the server name begings to variate. For example ``lobby-*``.
 <br>Another example with server names like ``CB01``, ``CB02`` etc. It would be ``CB*`` or ``CB0*`` then.
 <br>Simple, right? ^^
 
