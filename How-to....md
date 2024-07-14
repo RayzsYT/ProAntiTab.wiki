@@ -5,7 +5,7 @@ It might sound weird but ProAntiTab tries to be as user-friendly as it possibly 
 <br>Well, it's actually pretty easy and self-explainable once it's understood!
 <br>Allow me to explain to you how my plugin can be used and how you can customize it to your personal liking! ^^
 <br><br><br>
-# Block or whitelist commands?
+# ... block or whitelist commands?
 <br>In the config.yml of ProAntiTab is an option called _"turn-blacklist-to-whitelist"_ that is enabled by default.
 <br>When this option is enabled, the general-list of PAT is acting like as a whitelist. That means that every other command is therefore blocked.
 <br>If this option is disabled, every command is accessable and tab-able except for those commands that are in the general-list.
@@ -47,7 +47,7 @@ To put a command to that list you have two options:
 <br>If you loose track of which commands you have added and not, don't worry. PAT tab-completes only possible commands but even if that doesn't do the job, you can always keep track of your current list by using the ``/(b)pat ls`` command.
 <br><br><br>
 
-## Block or whitelist commands only on specific servers
+## ... block or whitelist commands only on specific servers
 Yes you heard right. You can set an entirely seperate list for one specific server and how to use it is very simple as well!
 <br><br>
 In your _storage.yml_ file of your proxy server is a part that looks pretty much like this:
@@ -63,7 +63,7 @@ global:
       commands:
         - kit
 ```
-...but what does that mean?
+... but what does that mean?
 <br><br>To explain it very simply. Think of each of these commands in there as an entire general-list just for this one specific server.
 <br>Therefore it's like in the previous explained topic "_[block or whitelist commands](https://github.com/RayzsYT/ProAntiTab/wiki/How-to...#block-or-whitelist-commands)_" just with the difference that there is a server name above that list which seperates the list for each of these servers.
 <br><br>That would lead to following outcome:
@@ -82,7 +82,7 @@ If you have multiple-servers with the same starting point, let's say ``lobby-1``
 <br>Another example with server names like ``CB01``, ``CB02`` etc. It would be ``CB*`` or ``CB0*`` then.
 <br>Simple, right? ^^
 
-### Exclude general-listed commands from specific servers
+### ... exclude general-listed commands from specific servers
 You might have noticed the section ``ignored-servers`` in the storage.yml that looks like this:
 ```yaml
   ignored-servers:
@@ -112,3 +112,7 @@ global:
 <br>The player would only be able to execute the **/spawn** and **/hub** command. (depends which mode is being used)
 <br><br>If the player is on the server **auth-1** or **auth-2**:
 <br>The player would only be able to execute the **/login** and **/register** command. (depends which mode is being used)
+
+<br><br><br>
+
+# ... use the Group-System?
