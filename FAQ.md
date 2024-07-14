@@ -31,7 +31,7 @@ global:
       commands:
         ...
 ```
-Then please lowercase all your server names:
+Then please lowercase all your server names so that your storage.yml looks like this instead:
 ```yaml
 global:
   ...
