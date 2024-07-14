@@ -4,6 +4,6 @@ Actually, yes you can. It is possible but only under specific conditions and it'
 If you want to install ProAntiTab on your proxy server alone and not on all backend servers, you need to know this:
 - You MUST have a Waterfall (+Forks) or Velocity proxy server.
 - The "Custom-Unknown-Command" feature won't work if enabled on the proxy.
-- Commands of a player might not automatically update after receiving a bypass permission. Requires a rejoin to work.
+- Commands of a player might not automatically update after receiving a bypass permission. Nevertheless, a simple rejoin should solve this.
 <br><br>
 **But remember this:** It wasn't intended to work that way! Therefore I can not and won't gurantee that it's gonna work doing so!
