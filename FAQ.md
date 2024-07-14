@@ -6,4 +6,4 @@ If you want to install ProAntiTab on your proxy server alone and not on all back
 - The "Custom-Unknown-Command" feature won't work if it's enabled on the proxy.
 - Commands of a player might not automatically update after receiving a bypass permission. Nevertheless, a simple rejoin should solve this.
 <br><br>
-**But remember this:** It wasn't intended to work that way! Therefore I can not and won't gurantee that it's gonna work doing so!
+**But remember this:** It wasn't intended to work that way! Therefore I can not and won't gurantee that it's gonna work!
