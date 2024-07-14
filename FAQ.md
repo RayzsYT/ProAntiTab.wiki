@@ -7,5 +7,5 @@ If you want to install ProAntiTab on your proxy server alone and not on all back
 - Commands of a player might not automatically update after receiving a bypass permission. Requires a rejoin to work.
 <br>
 <br>
-**But remember this**: It wasn't intended to work that way! Therefore I do not gurantee it's gonna work.
+**But remember this:** It wasn't intended to work that way! Therefore I do not gurantee it's gonna work.
 <br>Well, I saw people using it that way and it seems to work. xd
