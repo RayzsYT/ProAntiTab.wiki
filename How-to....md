@@ -116,3 +116,5 @@ global:
 <br><br><br>
 
 # ... use the Group-System?
+## ... add commands to group?
+### ... add commands to a group on a specific server?
