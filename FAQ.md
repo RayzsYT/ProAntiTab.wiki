@@ -8,7 +8,7 @@ If you want to install ProAntiTab on your proxy server alone and not on all back
 <br><br>
 **But remember this:** It wasn't intended to work that way! Therefore I can not and won't gurantee that it's gonna work!
 
-<br><br><br>
+<br><br>
 
 # Commands on specific servers do not appear
 If ProAntiTab doesn't display ANY commands at all on a specific server, it's most likely because your server names are with uppercased letters.
