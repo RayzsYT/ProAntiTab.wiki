@@ -15,7 +15,7 @@ If ProAntiTab doesn't display ANY commands at all on a specific server, it's mos
 <br>
 It is a bug in the system I'm still trying to fix but it won't dissappear that easy. So it seems at least.
 <br>
-In short: It should actually even work with uppercased server names, but it does not if the server names in the storage.yml are uppercased!
+It should work with uppercased server names in general, but it does not if the server names in the storage.yml are uppercased!
 <br>
 **In short:** If your storage.yml looks like this:
 ```yaml
