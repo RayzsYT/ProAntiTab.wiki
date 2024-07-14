@@ -1,5 +1,5 @@
 # Can I install PAT just on my proxy server?
-Actually, yes you can. It is possible but only under specific conditions and sacrifices.
+Actually, yes you can. It is possible but only under specific conditions and it's not without sacrifices.
 <br><br>
 If you want to install ProAntiTab on your proxy server alone and not on all backend servers, you need to know this:
 - You MUST have a Waterfall (+Forks) or Velocity proxy server.
