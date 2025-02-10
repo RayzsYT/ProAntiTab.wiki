@@ -168,5 +168,20 @@ For now, we will focus on the list of commands.
 <br>
 This list of commands here are all the commands people with permissions of that group will inherit afterwards.
 
-## Add commands to group
+## Add/Remove commands to group
+
+With that being said, adding or removing a command from/to a group isn't that hard either.
+<br>
+As always, the easiest and simplest way would be to use the ingame command: ``/(b)pat add/remove <command> <group>
+Here an example:
+
+If we were to execute ``/(b)pat add spawn testgroup``, then our storage.yml would change as follow:
+```yaml
+groups:
+  testgroup:
+    priority: 1
+    commands:
+    - spawn
+```
+
 ### Add commands to a group on a specific server
