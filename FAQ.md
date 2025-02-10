@@ -4,7 +4,7 @@ Actually, yes, you can. It is possible but only under specific conditions, and i
 - You MUST have a Waterfall (+Forks) or Velocity proxy server.  
 - The "Custom-Unknown-Command" feature won't work if it's enabled on the proxy.  
 - Commands of a player might not automatically update after receiving a bypass permission. Nevertheless, a simple rejoin should solve this.  
-<br><br>  
+<br>
 **But remember this:** It wasn't intended to work that way! Therefore, I cannot and won't guarantee that it's going to work!  
 
 <br><br>  
