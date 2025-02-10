@@ -50,7 +50,7 @@ global:
 ## Case 2: Velocity with missing server-specific lists  
 If you are using ProAntiTab on a Velocity network, you might not have any tab-completion at all on one specific server.  
 <br>This is due to a bug within PAT's code that I'm unable to fix. (Yeah, sorry ;c)  
-<br>So, how do you fix it? It's pretty easy, actually.  
+So, how do you fix it? It's pretty easy, actually.  
 <br><br>  
 
 Let's say we have a network with the servers ``hub``, ``survival``, and ``creative``  
@@ -71,18 +71,22 @@ global:
         - rtp
         - spawn
 ```
-<br>Now let's assume that we are currently on the server ``hub``.  
-<br>With that, we are able to execute the following commands: ``/hub & /shop``  
+Now let's assume that we are currently on the server ``hub``.  
+With that, we are able to execute the following commands: ``/hub & /shop``  
 <br>Now let us join the ``survival`` server. Logically, we would then be able to use the following commands: ``/hub, /tpa, /rtp & /spawn``  
-<br><br>  
 
-Now, let us go to the ``creative`` server. ``Creative`` does not have a server-specific list as the others have and therefore only allows the ``/hub`` command.  
+<br><br>
+
+Now, let us go to the ``creative`` server. ``Creative`` does not have a server-specific list as the others have and therefore only allows the ``/hub`` command.
+
+<br>
+
 Well, this is partially correct and related to the bug. We are indeed able to execute ``/hub``, but we are unable to tab-complete it.  
 This is because ``creative`` does not have a specific server list. But how do we fix this?  
-<br><br>  
+<br><br>
 
 Don't worry. As stupid as this bug is, it's way easier to fix it in the storage.yml. ^^  
-<br><br>  
+<br><br>
 
 Just add an empty list of commands for this one server to avoid this issue. It just requires a list of commands—even if empty.  
 <br>You could use the list to add actual commands, or you can just leave it empty.  
