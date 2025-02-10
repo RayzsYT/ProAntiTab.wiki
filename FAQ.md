@@ -82,11 +82,8 @@ Now, let us go to the ``creative`` server. ``Creative`` does not have a server-s
 
 Well, this is partially correct and related to the bug. We are indeed able to execute ``/hub``, but we are unable to tab-complete it.  
 This is because ``creative`` does not have a specific server list. But how do we fix this?  
-<br><br>
-
+<br>
 Don't worry. As stupid as this bug is, it's way easier to fix it in the storage.yml. ^^  
-<br><br>
-
 Just add an empty list of commands for this one server to avoid this issue. It just requires a list of commands—even if empty.  
 <br>You could use the list to add actual commands, or you can just leave it empty.  
 Here's an example of such an empty command list:   
@@ -108,4 +105,25 @@ global:
         - spawn
     creative:
       commands: []
-```  
+```
+Or we can also add some commands to that list:
+```yaml
+global:
+  commands:
+    - hub
+  ignored-servers:
+    - auth-*
+  servers:
+    hub:
+      commands:
+        - shop
+    survival:
+      commands:
+        - tpa
+        - rtp
+        - spawn
+    creative:
+      commands:
+        - plot
+```
+With that, the player is now able to tab complete and execute the following commands: ``/hub & /plot``! ^^
