@@ -196,7 +196,7 @@ Why is that? It's because PAT groups were intentionally created to ONLY allow co
 <br>
 <br>
 Further explanation coming in future. Sorry ;c
-## What exactly is the priority system?
+## What exactly does the priority system do?
 Allow me to explain it through a simple example.
 <br>
 _It's actually just an answer from my [Discord](https://discord.com/channels/823248727212818452/1164728711858376774/1321153767235911760) server. xd_
