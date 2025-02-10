@@ -144,9 +144,12 @@ Afterwards, you can just give the player the permission of this group instead of
 ## Create a group
 
 Creating a PAT group is pretty easy.
-The easiest and simplest way would be to use the ingame command:
-``/(b)pat creategroup testgroup
 <br>
+The easiest and simplest way would be to use the ingame command:
+``/(b)pat creategroup testgroup``
+
+<br>
+
 Of course, you can also do it in the ``storage.yml`` directly.
 ```yaml
 groups:
