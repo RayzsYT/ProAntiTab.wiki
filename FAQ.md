@@ -49,7 +49,7 @@ global:
 
 ## Case 2: Velocity with missing server-specific lists  
 If you are using ProAntiTab on a Velocity network, you might not have any tab-completion at all on one specific server.  
-<br>This is due to a bug within PAT's code that I'm unable to fix. (Yeah, sorry ;c)  
+This is due to a bug within PAT's code that I'm unable to fix. (Yeah, sorry ;c)  
 So, how do you fix it? It's pretty easy, actually.  
 <br><br>  
 
@@ -73,10 +73,9 @@ global:
 ```
 Now let's assume that we are currently on the server ``hub``.  
 With that, we are able to execute the following commands: ``/hub & /shop``  
-<br>Now let us join the ``survival`` server. Logically, we would then be able to use the following commands: ``/hub, /tpa, /rtp & /spawn``  
-
-<br><br>
-
+<br>
+Now let us join the ``survival`` server. Logically, we would then be able to use the following commands: ``/hub, /tpa, /rtp & /spawn``  
+<br>
 Now, let us go to the ``creative`` server. ``Creative`` does not have a server-specific list as the others have and therefore only allows the ``/hub`` command.
 
 <br>
