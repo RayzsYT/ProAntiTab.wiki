@@ -229,8 +229,6 @@ If both groups would have the exact same priority, then the player could use ``/
 
 But in the shown example, both priorities are different. With that, the player can only see and execute ``/msg``.
 <br>
-All the other commands from the general list will be added to the player automatically of course. ^^
+All the other commands from the general list will be added to the player automatically of course.
 <br>
-<br>
-
 But in the shown example, both priorities are different. With that, the player can only see and execute ``/msg``.
