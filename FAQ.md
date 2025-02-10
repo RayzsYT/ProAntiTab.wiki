@@ -73,7 +73,7 @@ global:
 ```
 <br>Now let's assume that we are currently on the server ``hub``.  
 <br>With that, we are able to execute the following commands: ``/hub & /shop``  
-<br>Now let us join the ``survival`` server. Logically, we would then be able to use the following commands: ``/tpa, /rtp & /spawn``  
+<br>Now let us join the ``survival`` server. Logically, we would then be able to use the following commands: ``/hub, /tpa, /rtp & /spawn``  
 <br><br>  
 
 Now, let us go to the ``creative`` server. ``Creative`` does not have a server-specific list as the others have and therefore only allows the ``/hub`` command.  
