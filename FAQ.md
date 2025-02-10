@@ -127,3 +127,12 @@ global:
         - plot
 ```
 With that, the player is now able to tab complete and execute the following commands: ``/hub & /plot``! ^^
+
+# Why can people see /pl and /ver even though it's blocked?
+Well, it's pretty simple. You most likely have left the features ``custom-plugins`` and ``custom-version`` enabled.
+<br>
+You see, enabling those features automatically makes the commands auto tab completable.
+<br>
+It's intentionally to act this way.
+<br> <br>
+Disabling those features will solve the issue and the commands shouldn't be tab-able anymore then. ^^
