@@ -156,10 +156,17 @@ groups:
     commands:
      ...
 ```
+
 <br>
+
 As you can see, a PAT group consist of 2 elements.
 - A priority
 - A list of commands
+
+What the priority means will be discussed later on this wiki.
+For now, we will focus on the list of commands.
+<br>
+This list of commands here are all the commands people with permissions of that group will inherit afterwards.
 
 ## Add commands to group
 ### Add commands to a group on a specific server
