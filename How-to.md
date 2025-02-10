@@ -197,9 +197,9 @@ Why is that? It's because PAT groups were intentionally created to ONLY allow co
 <br>
 Further explanation coming in future. Sorry ;c
 ## What exactly is the priority system?
-Allow me to explain it through a simple example due to my own lazyness.
+Allow me to explain it through a simple example.
 <br>
-_Actually from my [Discord](https://discord.com/channels/823248727212818452/1164728711858376774/1321153767235911760) xd_
+_It's actually just an answer from my [Discord](https://discord.com/channels/823248727212818452/1164728711858376774/1321153767235911760) server. xd_
 <br>
 <br>
 A player might be assigned to two groups ``verified`` and ``unverified`` for example.
