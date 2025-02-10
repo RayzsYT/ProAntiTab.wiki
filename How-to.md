@@ -132,5 +132,17 @@ global:
 <br><br><br>
 
 # Use the Group-System
+Now let's do the most interesting part. GROUPS. But what exactly groups?
+<br>
+Well, groups are basically a list of commands that players are always able to execute. Of course only, if the players have permission to this group.
+But why would we want something complicated such as this?
+
+<br>
+You see, there might be the case you would want one LuckPerms group to be able to use multiple commands such as ``/ban``. Problem is, giving each Luckperms group the necessary PAT bypass permission by hand is a pain in the ass. xd
+
+<br>
+
+So what we would wanna do instead is creating a PAT group which includes all the necessary commands for that group and give the permission of this one PAT group to the LuckPerms group instead.
+
 ## Add commands to group
 ### Add commands to a group on a specific server
