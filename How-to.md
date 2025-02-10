@@ -148,8 +148,6 @@ Creating a PAT group is pretty easy.
 The easiest and simplest way would be to use the ingame command:
 ``/(b)pat creategroup testgroup``
 
-<br>
-
 Of course, you can also do it in the ``storage.yml`` directly.
 ```yaml
 groups:
@@ -158,6 +156,10 @@ groups:
     commands:
      ...
 ```
+<br>
+As you can see, a PAT group consist of 2 elements.
+- A priority
+- A list of commands
 
 ## Add commands to group
 ### Add commands to a group on a specific server
