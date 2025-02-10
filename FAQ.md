@@ -84,7 +84,7 @@ Well, this is partially correct and related to the bug. We are indeed able to ex
 This is because ``creative`` does not have a specific server list. But how do we fix this?  
 <br>
 Don't worry. As stupid as this bug is, it's way easier to fix it in the storage.yml. ^^  
-Just add an empty list of commands for this one server to avoid this issue. It just requires a list of commands—even if empty.  
+Just add an empty list of commands for this one server to avoid this issue. It just requires a list of commands— even if it's empty.  
 <br>You could use the list to add actual commands, or you can just leave it empty.  
 Here's an example of such an empty command list:   
 
