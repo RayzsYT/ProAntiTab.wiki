@@ -223,12 +223,8 @@ groups:
 The player has the permission ``proantitab.group.verified`` and ``proantitab.group.unverified``.
 <br>
 If both groups would have the exact same priority, then the player could use ``/hub`` and ``/msg``.
-
-<br>
 <br>
 
 But in the shown example, both priorities are different. With that, the player can only see and execute ``/msg``.
 <br>
 All the other commands from the general list will be added to the player automatically of course.
-<br>
-But in the shown example, both priorities are different. With that, the player can only see and execute ``/msg``.
