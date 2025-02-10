@@ -172,7 +172,7 @@ This list of commands here are all the commands people with permissions of that 
 
 With that being said, adding or removing a command from/to a group isn't that hard either.
 <br>
-As always, the easiest and simplest way would be to use the ingame command: ``/(b)pat add/remove <command> <group>
+As always, the easiest and simplest way would be to use the ingame command: ``/(b)pat add/remove <command> <group>``
 Here an example:
 
 If we were to execute ``/(b)pat add spawn testgroup``, then our storage.yml would change as follow:
@@ -185,3 +185,14 @@ groups:
 ```
 
 ### Add commands to a group on a specific server
+The storage.yml differs from proxy and Spigot only version.
+In here, there's the same case.
+<br>
+The rest is almost exactly like in the section previously on "[Block or whitelist commands only on specific servers](https://github.com/RayzsYT/ProAntiTab/wiki/How-to#block-or-whitelist-commands-only-on-specific-servers)" just with the difference that we are actually ONLY allowing commands now.
+<br>
+This is mainly because PAT-group related commands are not depended on wether the server is running PAT on whitelist or blacklist mode.
+<br>
+Why is that? It's because PAT groups were intentionally created to ONLY allow commands for players. ^^
+<br>
+<br>
+Further explanation coming in future. Sorry ;c
