@@ -77,8 +77,8 @@ global:
 <br><br>  
 
 Now, let us go to the ``creative`` server. ``Creative`` does not have a server-specific list as the others have and therefore only allows the ``/hub`` command.  
-<br>Well, this is partially correct and related to the bug. We are indeed able to execute ``/hub``, but we are unable to tab-complete it.  
-<br>This is because ``creative`` does not have a specific server list. But how do we fix this?  
+Well, this is partially correct and related to the bug. We are indeed able to execute ``/hub``, but we are unable to tab-complete it.  
+This is because ``creative`` does not have a specific server list. But how do we fix this?  
 <br><br>  
 
 Don't worry. As stupid as this bug is, it's way easier to fix it in the storage.yml. ^^  
