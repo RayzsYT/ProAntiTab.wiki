@@ -196,3 +196,41 @@ Why is that? It's because PAT groups were intentionally created to ONLY allow co
 <br>
 <br>
 Further explanation coming in future. Sorry ;c
+## What exactly is the priority system?
+Allow me to explain it through a simple example due to my own lazyness. (Bcs the answer is actually from my Discord server xd)
+<br>
+<br>
+A player might be assigned to two groups ``verified`` and ``unverified`` for example.
+<br>
+The group ``verified`` has a priority of ``1`` and the ``unverified`` group has a priority of ``2``.
+<br>
+Because the player is in both groups, only the commands from the group with the ``lower`` priority will show up for the player.
+<br>
+The commands in the group with the higher priority number is being ignored and the player won't inherit any commands from that group.
+
+Example:
+```yaml
+groups:
+  unverified:
+    priority: 2
+    commands:
+      - hub
+  verified:
+    priority: 1
+    commands:
+      - msg
+```
+The player has the permission ``proantitab.group.verified`` and ``proantitab.group.unverified``.
+<br>
+If both groups would have the exact same priority, then the player could use ``/hub`` and ``/msg``.
+
+<br>
+<br>
+
+But in the shown example, both priorities are different. With that, the player can only see and execute ``/msg``.
+<br>
+All the other commands from the general list will be added to the player automatically of course. ^^
+<br>
+<br>
+
+But in the shown example, both priorities are different. With that, the player can only see and execute ``/msg``.
