@@ -148,7 +148,7 @@ The easiest and simplest way would be to use the ingame command:
 ``/(b)pat creategroup testgroup
 <br>
 Of course, you can also do it in the ``storage.yml`` directly.
-``yaml
+```yaml
 groups:
   testgroup:
     priority: 1
