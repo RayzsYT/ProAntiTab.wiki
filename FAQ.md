@@ -13,9 +13,9 @@ Actually, yes, you can. It is possible but only under specific conditions, and i
 ## Case 1: Uppercased server names  
 
 If ProAntiTab doesn't display ANY commands at all on a specific server, it's most likely because your server names contain uppercase letters.  
-<br>It is a bug in the system that I'm still trying to fix, but it won't disappear that easily—so it seems, at least.  
-<br>It should work with uppercase server names in general, but it does not if the server names in storage.yml are uppercase!  
-<br><br>  
+<br>It is a bug in the system that I'm still trying to fix, but it won't disappear that easily— so it seems, at least.  
+<br>This goes for both the server names in the ``storage.yml`` and your proxy ``config.yml``.
+<br><br>
 
 **In short:** If your storage.yml looks like this:  
 ```yaml
@@ -31,7 +31,7 @@ global:
       commands:
         ...
 ```
-... then please lowercase all your server names so that your storage.yml looks like this afterward:  
+... then please lowercase all your server names so that your storage.yml looks like this afterwards:
 ```yaml
 global:
   ...
@@ -44,9 +44,7 @@ global:
     factions:
       commands:
         ...
-```  
-
-<br> The same goes for the server names you have set on your proxy and see when you type ``/server``, so please be aware!  
+```
 
 ## Case 2: Velocity with missing server-specific lists  
 If you are using ProAntiTab on a Velocity network, you might not have any tab-completion at all on one specific server.  
