@@ -11,10 +11,13 @@ Actually, yes, you can. It is possible but only under specific conditions, and i
 <br><br>  
 
 # Why do I not have the permission to execute a command?
-It's a confusion I've heard a couple of times, thinking that registering a command with would automatically make the command executable for any player.
-This is only partially right though.
+Some people might think that by registering a command using PAT would automatically make the command executable for any player.
+<br>
+This is only partially correct though.
 <br>
 Just because a command is registered in PAT doesn't automatically mean that it can be used. You still require the actual permission for the command.
+<br>
+Here's an example: Let's say you registered the ``/ban`` command for a PAT group or listed it in the general list. The player still would require the actual ban permission from the ban plugin to use the command though.
 
 <br>
 Just think of the way you would give a player normal permissions to access a command if PAT would not be installed.
