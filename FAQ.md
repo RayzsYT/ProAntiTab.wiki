@@ -10,6 +10,25 @@ Actually, yes, you can. It is possible but only under specific conditions, and i
 
 <br><br>  
 
+# Why do I not have the permission to execute a command?
+It's a confusion I've heard a couple of times, thinking that registering a command with would automatically make the command executable for any player.
+This is only partially right though.
+<br>
+Just because a command is registered in PAT doesn't automatically mean that it can be used. You still require the actual permission for the command.
+
+<br>
+Just think of the way you would give a player normal permissions to access a command if PAT would not be installed.
+This is just the way PAT works and was intended to be used.
+
+<br>
+You see. PAT only filters all available tab completions a player already has.
+It's able to filter them out to the way the administrator want them to be.
+<br>
+But PAT **cannot** create new tab completions and commands out of nowhere.
+It can only remove the already available once.
+
+<br><br>
+
 # Why do my commands not appear on some servers?  
 ## Case 1: Uppercased server names  
 
@@ -129,6 +148,8 @@ global:
 With that, the player is now able to tab complete and execute the following commands: ``/hub & /plot``! ^^
 
 # Why can people see /pl and /ver even though it's blocked?
+**Warning: This has changed since the v1.9.1 update**
+
 Well, it's pretty simple. You most likely have left the features ``custom-plugins`` and ``custom-version`` enabled.
 <br>
 You see, enabling those features automatically makes the commands auto tab completable.
