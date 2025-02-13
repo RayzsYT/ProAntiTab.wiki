@@ -21,7 +21,7 @@ Here's an example: Let's say you registered the ``/ban`` command for a PAT group
 
 <br>
 
-Just think of the way you would give a player normal permissions to access a command if PAT would not be installed.
+Just think of the way you would give a player the permissions to use a command the normal way, if PAT would not be installed.
 This is just the way PAT works and was intended to be used.
 
 <br>
