@@ -20,14 +20,17 @@ Just because a command is registered in PAT doesn't automatically mean that it c
 Here's an example: Let's say you registered the ``/ban`` command for a PAT group or listed it in the general list. The player still would require the actual ban permission from the ban plugin to use the command though.
 
 <br>
+
 Just think of the way you would give a player normal permissions to access a command if PAT would not be installed.
 This is just the way PAT works and was intended to be used.
 
 <br>
+
 You see. PAT only filters all available tab completions a player already has.
 It's able to filter them out to the way the administrator want them to be.
 
 <br>
+
 But PAT **cannot** create new tab completions and commands out of nowhere.
 It can only remove the already available once.
 
