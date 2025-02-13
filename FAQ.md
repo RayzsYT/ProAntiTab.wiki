@@ -11,7 +11,7 @@ Actually, yes, you can. It is possible but only under specific conditions, and i
 <br><br>  
 
 # Why do I not have the permission to execute a command?
-Some people might think that by registering a command using PAT would automatically make the command executable for any player.
+Some people might think that by registering a command using PAT automatically makes the command executable for any player.
 <br><br>
 This is only **partially** correct though.
 <br><br>
