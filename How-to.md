@@ -168,6 +168,15 @@ For now, we will focus on the list of commands.
 <br>
 This list of commands here are all the commands people with permissions of that group will inherit afterwards.
 
+## Assign a PAT group to a player
+
+In order for a player to inherit the commands from a PAT group, you simply have to give permission: ``proantitab.group.<group>``
+
+<br>
+**Example with the PAT group: examplegroup**
+<br>
+Permission: ``proantitab.group.examplegroup``
+
 ## Add/Remove commands to group
 
 With that being said, adding or removing a command from/to a group isn't that hard either.
@@ -195,7 +204,6 @@ This is mainly because PAT-group related commands are not depended on wether the
 Why is that? It's because PAT groups were intentionally created to ONLY allow commands for players. ^^
 <br>
 <br>
-Further explanation coming in future. Sorry ;c
 ## What exactly does the priority system do?
 Allow me to explain it through a simple example.
 <br>
