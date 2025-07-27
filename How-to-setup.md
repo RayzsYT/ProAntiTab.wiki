@@ -26,7 +26,7 @@ Go to your proxy plugins folder, open the _ProAntiTab/token.yml_ file, search fo
 ```yaml 
 token: ID32-FNI3-3FOc-34FD
 ```
-<br><br>
+<br>
 **Step 3**
 <br>
 Next, go to your backend server plugins folder, open the _ProAntiTab/config.yml_ and search for "handle-through-proxy".
