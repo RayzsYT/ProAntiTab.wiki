@@ -11,8 +11,6 @@ Start your server and everything is done! ^^
 <br><br><br>
 # Proxy & Spigot (e.g.: Bungeecord & Spigot)
 
-<br> <br>
-
 **Step 1**
 <br>
 Install ProAntiTab on all servers. That includes your proxy and all backend servers.
