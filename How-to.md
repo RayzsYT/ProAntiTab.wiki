@@ -303,3 +303,86 @@ Example with **/cmi tpa**:
 ```yaml
 - "[TAB]cmi tpa"
 ```
+
+# Creata a custom response
+
+You might have already noticed, but you can create custom responses with PAT for each and every command combination, as long as they are blocked by PAT.
+<br>
+
+Those custom responses can be done within the `plugins/ProAntiTab/custom-responses.yml` file.
+<br>
+In there are examples including all their actions listed. Considering it's more of a copy-paste task and easy to read, I'll focus more on how to apply the examples.
+<br>
+
+Let's take one of those pre-made examples and turn it into an actual custom-response:
+```yaml
+#example-with-kits:
+#  triggers:
+#    - "kit *"
+#  message:
+#    - "&cThis kit does not exist!"
+#  actions:
+#    - "actionbar::&cSorry %player%, but this kit does not exist!"
+```
+
+To activate this example, just remove the `#`'s:
+```yaml
+example-with-kits:
+  triggers:
+    - "kit *"
+  message:
+    - "&cThis kit does not exist!"
+  actions:
+    - "actionbar::&cSorry %player%, but this kit does not exist!"
+```
+
+Now you can change it to your personal liking. Other trigger commands, messages, actions, etc...
+<br>
+
+Also, the name at the very top **example-with-kits** can actually be anything. You could even literally call it **apple-pie**.
+<br>
+But it's important to keep each name for the custom-responses unique. So please don't do something like:
+```yaml
+kits-response:
+  triggers:
+    - "kit *"
+  message:
+    - "&cThis kit does not exist!"
+  actions:
+    - "actionbar::&cSorry %player%, but this kit does not exist!"
+
+kits-response:
+  triggers:
+    ...
+  message:
+    - ...
+  actions:
+    - ...
+```
+
+**All custom-response must have unique names!**
+```yaml
+kits-response:
+  triggers:
+    - ...
+  message:
+    - ...
+  actions:
+    - ...
+
+help-response:
+  triggers:
+    - ...
+  message:
+    - ...
+  actions:
+    - ...
+
+plugin-response:
+  triggers:
+    - ...
+  message:
+    - ...
+  actions:
+    - ...
+```
