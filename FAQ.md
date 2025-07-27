@@ -97,7 +97,10 @@ and you have both the ``proantitab.group.admin`` and ``proantitab.group.moderato
 Then according to the way the [priority system](https://github.com/RayzsYT/ProAntiTab/wiki/How-to#what-exactly-does-the-priority-system-do) acts, you can **only** use ``/tell`` and ``msg``, but would be unable to use ``ban`` and ``kick``.
 
 <br>
-For an easy and simple solution, just set all group priorities to **1**. Once you understood how the group priority system was actually meant to work, you can use it again.
+For an easy and simple solution, just set all group priorities to *1*.
+<br>
+Once you understood how the group priority system was actually meant to work, you can use it again.
+
 ```yaml
 etc . . .
 groups:
@@ -111,5 +114,6 @@ groups:
       - ban
       - kick
 ```
-<br><br>
-But until then, perhaps avoiding it first would be the best option. It's not mandatory to use after all. ^^
+
+<br>
+But until then, perhaps avoiding it first would be the best approach. It's not mandatory to use after all. ^^
