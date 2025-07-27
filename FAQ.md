@@ -71,3 +71,45 @@ Also, permissions don't really have a **command** which they are connected to. O
 <br>
 <br>
 Sort to put it shorty: Nope, it's unfortunately impossible to make.
+
+<br><br>
+
+# Why do my PAT group commands not work?
+
+Well, in general you have to make sure that the user actually has the permission for this group. Here I'm referring to the `proantitab.group.<group>` permission.
+<br><br>
+But let's say you've already done that. Let's say your storage.yml looks like this:
+```yaml
+etc . . .
+groups:
+  admin:
+    priority: 1
+    commands:
+      - tell
+      - msg
+    moderator: 2
+    commands:
+      - ban
+      - kick
+``` 
+and you have both the ``proantitab.group.admin`` and ``proantitab.group.moderator`` permission.
+<br>
+Then according to the way the [priority system](https://github.com/RayzsYT/ProAntiTab/wiki/How-to#what-exactly-does-the-priority-system-do) acts, you can **only** use ``/tell`` and ``msg``, but would be unable to use ``ban`` and ``kick``.
+
+<br>
+For an easy and simple solution, just set all group priorities to **1**. Once you understood how the group priority system was actually meant to work, you can use it again.
+```yaml
+etc . . .
+groups:
+  admin:
+    priority: 1
+    commands:
+      - tell
+      - msg
+    moderator: 1
+    commands:
+      - ban
+      - kick
+```
+<br><br>
+But until then, perhaps avoiding it first would be the best option. It's not mandatory to use after all. ^^
