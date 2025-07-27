@@ -265,6 +265,41 @@ Here's a list of them:
 Here are a few examples:
 <br>
 
-- Only allow **/tpa <player>**:
+**/tpa <player>**:
 ```yaml
 - tpa %online_players%
+```
+<br>
+
+**/pay <numbers>**:
+```yaml
+- pay %numbers%
+```
+<br>
+
+**/system gui <NOTHNG_AFTERWARDS>**: (Allows `/system gui` but not `/system gui xyz`)
+```yaml
+- system gui _-
+```
+
+# Make a command executable / tab-completable only
+
+## Make a command executable only:
+
+If you wish to make a command only executable, then you can use the `[CMD]` variable.
+<br>
+
+Example with **/cmi tpa**:
+```yaml
+- "[CMD]cmi tpa"
+```
+
+## Make a tab-completable only:
+
+If you wish to make a command only tab-completable, then you can use the `[TAB]` variable.
+<br>
+
+Example with **/cmi tpa**:
+```yaml
+- "[TAB]cmi tpa"
+```
