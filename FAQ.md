@@ -11,13 +11,39 @@ Actually, yes, you can. It is possible but only under specific conditions, and i
 <br><br>  
 
 # Why do I not have the permission to execute a command?
-Some people might think that by registering a command using PAT automatically makes the command executable for any player.
+Some people might assume that by registering a command in PAT automatically makes the command work completely, but then get a "No permissions" message instead.
+<br>
+Well, if this is a message you haven't set in ProAntiTab, then it is most certainly not from ProAntiTab and actually sent by the plugin which created this command.
 <br><br>
-This is only **partially** correct though.
+**Here an example:**
+Let's say you have registered the following command from Essentials:
+
+```yaml
+global:
+  commands:
+    - gm
+```
+
+Then according to PAT, you are allowed to execute and tab-complete ``/gm``. 
+<br>
+But if you don't have the actual permission for this command, then you would most likely get message saying something like "No permission".
+<br>
+You might not even be able to tab-complete the command.
+
 <br><br>
-Just because a command is registered in PAT doesn't automatically mean that it can be used. You still require the actual permission for the command.
+
+This basically just means that you are missing the actual permission for this command.
+<br>
+In this case, it would be the ``essentials.gm`` permission, which the user requires additionally.
+
 <br><br>
-Here's an example: Let's say you registered the ``/ban`` command for a PAT group or listed it in the general list. The player still would require the actual ban permission from the ban plugin to use the command though.
+**Or to put it more simply:**
+<br>
+Just because a command is registered in PAT, doesn't automatically mean that it can be accessed comepletely. You still require the actual permission for the command.
+<br><br>
+**Here's another example:**
+<br>
+Let's say you registered the ``/ban`` command for a PAT group or listed it in the general list. The player still would require the actual ban permission from the ban plugin to use the command though.
 
 <br>
 
