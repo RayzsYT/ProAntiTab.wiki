@@ -294,7 +294,7 @@ Example with **/cmi tpa**:
 - "[CMD]cmi tpa"
 ```
 
-## Make a tab-completable only:
+## Make a command tab-completable only:
 
 If you wish to make a command only tab-completable, then you can use the `[TAB]` variable.
 <br>
