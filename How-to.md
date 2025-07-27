@@ -238,3 +238,33 @@ If both groups would have the exact same priority, then the player could use ``/
 But in the shown example, both priorities are different. With that, the player can only see and execute ``/msg``.
 <br>
 All the other commands from the general list will be added to the player automatically of course.
+
+# Use the Sub-Argument System
+
+The sub-argument system in PAT is actually quite easy to use.
+<br>
+Let's say you want to allow a command something like `/help Minecraft` only, then it would look like this:
+```yaml
+global:
+  commands:
+    - help Minecraft
+```
+
+Now let's make it a bit more complicated. PAT has so called "variables" which allow certain things.
+<br> 
+Here's a list of them:
+```yaml
+# %hidden_online_players% = Online players (Removed from tab-completion)
+# %online_players%        = Online players
+# %hidden_players%        = Registered players (Removed from tab-completion)
+# %players%               = Registered players
+# %numbers%               = Numbers, such as 1000 or 1.000
+# _-                      = Block everything after
+```
+<br>
+Here are a few examples:
+<br>
+
+- Only allow **/tpa <player>**:
+```yaml
+- tpa %online_players%
