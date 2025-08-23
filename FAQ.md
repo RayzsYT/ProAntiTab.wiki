@@ -3,7 +3,7 @@ Actually, yes, you can. It is possible but only under specific conditions, and i
 <br>If you want to install ProAntiTab on your proxy server alone and not on all backend servers, you need to know this:  
 - If your proxy happens to be Bungeecord, then the sub-argument system won't filter the tab-completions. For it to work, it is required to have the backend servers connected to the proxy server using the PAT token again.
 - The "Custom-Unknown-Command" feature won't work if it's enabled on the proxy.  
-- Commands of a player wil not automatically update (even after giving a permission). It is required for the player to rejoin/switch the servers, in order to update its commands. (Referring to the tab-completions only)
+- Commands of a player will not automatically update (even after giving a permission). It is required for the player to rejoin/switch the servers, in order to update its commands. (Referring to the tab-completions only)
 <br>
 
 **But remember this:** It wasn't intended to work that way! Therefore, I cannot and won't guarantee that it's going to work!  
@@ -70,7 +70,7 @@ Why? Because each and every plugin has different ways of checking for command pe
 Also, permissions don't really have a **command** which they are connected to. Only the other way around, and only able to check, if the command has been made properly using the plugin.yml, which most plugins haven't done.
 <br>
 <br>
-Sort to put it shorty: Nope, it's unfortunately impossible to make.
+So to put it shorty: Nope, it's unfortunately impossible to make.
 
 <br><br>
 
