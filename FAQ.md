@@ -70,7 +70,7 @@ Why? Because each and every plugin has different ways of checking for command pe
 Also, permissions don't really have a **command** which they are connected to. Only the other way around, and only able to check, if the command has been made properly using the plugin.yml, which most plugins haven't done.
 <br>
 <br>
-So to put it shorty: Nope, it's unfortunately impossible to make.
+So to put it shortly: Nope, it's unfortunately impossible to make.
 
 <br><br>
 
