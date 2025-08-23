@@ -177,7 +177,7 @@ Example with the PAT group: examplegroup
 <br>
 Required permission: proantitab.group.examplegroup
 
-## Add/Remove commands to group
+## Add/Remove commands for PAT groups
 
 With that being said, adding or removing a command from/to a group isn't that hard either.
 <br>
@@ -260,6 +260,7 @@ Here's a list of them:
 # %players%               = Registered players
 # %numbers%               = Numbers, such as 1000 or 1.000
 # _-                      = Block everything after
+# -_                      = Block base-command
 ```
 <br>
 Here are a few examples:
@@ -268,6 +269,13 @@ Here are a few examples:
 **/tpa <player>**:
 ```yaml
 - tpa %online_players%
+```
+<br>
+
+Allows **/help Minecraft** but blocks **/help**:
+```yaml
+- help -_
+- help Minecraft
 ```
 <br>
 
