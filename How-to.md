@@ -312,7 +312,7 @@ Example with **/cmi tpa**:
 - "[TAB]cmi tpa"
 ```
 
-# Creata a custom response
+# Create a custom response
 
 You might have already noticed, but you can create custom responses with PAT for each and every command combination, as long as they are blocked by PAT.
 <br>
