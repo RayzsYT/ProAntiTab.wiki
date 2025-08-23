@@ -39,17 +39,17 @@ To put a command to that list you have two options:
 <br>
 <br>**Option 1:**
 <br>Use the in-game commands.
-<br>Just type /(b)pat add (command) to add a command to the list or /(b)pat rem (command) to remove a command from the list.
-<br>You can also clear the entire list with /(b)pat clear, which empties it completely.
+<br>Just type ``/(b)pat add (command)`` to add a command to the list or ``/(b)pat rem (command)`` to remove a command from the list.
+<br>You can also clear the entire list with ``/(b)pat clear``, which empties it completely.
 <br>
 
 <br>**Option 2:** 
 <br>Manually add more lines and write the commands in the file yourself.
-<br>After making changes, simply execute the /(b)pat reload command, and everything should be set!
+<br>After making changes, simply execute the ``/(b)pat reload`` command, and everything should be set!
 <br>
 
 <br>If you lose track of which commands you've added, don't worry. PAT tab-completes only possible commands.
-<br>And even if that doesn’t help, you can always check your current list with the /(b)pat ls command.
+<br>And even if that doesn’t help, you can always check your current list with the ``/(b)pat ls command``.
 <br><br><br>
 
 ## Block or whitelist commands only on specific servers
@@ -72,29 +72,29 @@ global:
 ... but what does that mean?
 <br><br>
 
-To explain it simply: Think of each command in this list as an entire general list specifically for that one server.
+To explain it simply: Think of each server-section in this list as an entire general list specifically for that one server.
 
 <br>It's similar to what I explained in the section "[Block or whitelist commands](https://github.com/RayzsYT/ProAntiTab/wiki/How-to...#block-or-whitelist-commands)" but with the difference that each list is separated by a server name.
 <br><br>
 
 That results in the following:
 <br>If a player is on the faction-1 server:
-<br>They will only be able to execute the /kit and /hub commands. (Depends on which mode is being used.)
+<br>They will only be able to execute the ``/kit`` and ``/hub`` commands. (Depends on which mode is being used.)
 <br><br>If a player is on the lobby-1 or lobby-2 servers:
-<br>They will only be able to execute the /spawn and /hub commands. (Depends on which mode is being used.)
+<br>They will only be able to execute the ``/spawn`` and ``/hub`` commands. (Depends on which mode is being used.)
 <br><br>
 
-As you may have noticed, both servers include the /hub command, even though it's not listed under them.
+As you may have noticed, both servers include the ``/hub`` command, even though it's not listed under them.
 <br>ProAntiTab merges the commands from the general list with the server-specific lists—but there are exceptions.
 
 <br>Editing this list works almost the same way as editing the general command list.
 <br>The command stays the same but with two additional words.
-<br>So it changes from /bpat add (command) to /bpat serv add (server) (command).
+<br>So it changes from ``/bpat add (command)`` to ``/bpat serv add (server) (command)``.
 <br><br>
 
-If you have multiple servers with the same name prefix, like lobby-1 and lobby-233, you can use a * where the variation starts.
-<br>For example: lobby-*.
-<br>Another example: If your server names are CB01, CB02, etc., you can use CB* or CB0*.
+If you have multiple servers with the same name prefix, like ``lobby-1`` and ``lobby-233``, you can use a ``*`` where the variation starts.
+<br>For example: ``lobby-*``.
+<br>Another example: If your server names are ``CB01``, ``CB02``, etc., you can use ``CB*`` or ``CB0*``.
 <br>Simple, right? ^^
 <br><br>
 
