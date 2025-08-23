@@ -49,7 +49,7 @@ To put a command to that list you have two options:
 <br>
 
 <br>If you lose track of which commands you've added, don't worry. PAT tab-completes only possible commands.
-<br>And even if that doesn’t help, you can always check your current list with the ``/(b)pat ls command``.
+<br>And even if that doesn’t help, you can always check your current list with the ``/(b)pat ls`` command.
 <br><br><br>
 
 ## Block or whitelist commands only on specific servers
