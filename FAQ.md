@@ -117,3 +117,55 @@ groups:
 
 <br>
 But until then, perhaps avoiding it first would be the best approach. It's not mandatory to use after all. ^^
+
+<br>
+
+# No known permissions plugin found
+You have gotten the following message in your server console and wondering what it means:
+```
+No known permissions plugin found, so some features may be disabled.
+Read more about it here: http://rayzs.de/products/proantitab/nkppf
+````
+
+<br>
+
+**But what does this mean and what features exactly are disabled?**
+<br>
+PAT works directly with some known permissions plugins such as LuckPerms and GroupManager to get and update PAT related permissions in advance.
+<br>
+This is being done to allow things like:
+
+```yaml
+- Auto detecting when a player receives a new PAT group permission. (Auto updating commands and such)
+- Fetching all PAT related permissions in advance to reduce performance issues.
+```
+
+<br>
+
+Something like this is only possible with some permission plugins which allow the developer to interact with such "scenarios" by providing "events" for the developer to work with. Such events are present in plugins like LuckPerms and GroupManager, which is why they both are considered "supported and known" inside PAT.
+
+<br>
+
+But what about the other permissions plugins like Phoenix which don't provide such an event for developers to work with?
+Well, this just means that PAT cannot do the things explained above. Here is a list of things of features which will not work and why.
+
+<br>
+
+**PAT groups of players won't update automatically, after giving them a new PAT group permission.**
+> This is because there simply is **no possible** way for me to know what PAT group permission has changed for a player.
+> I would have to check all group permissions for all players in a period of time just to provide such a feature in this case,
+> which would only lead to unnecessary performance issues, which is why it will simply not work.
+
+**What does it mean for you?**
+
+1. This simply means that you would have to update the player permission yourself by using the following command: ``/(b)pat update <user>``
+2. Or your simply let this user rejoin the server. This should auto update all of its permissions automatically.
+
+<br>
+<br>
+
+**The permission proantitab.bypass.<command> won't work for you.**
+> This permission heavily relies on checking for all commands if they have this permission, which simply is a very heavy check,
+> if PAT isn't able to fetch all PAT related permissions in advance, which is why it's simply disabled.
+
+**PS**: This feature wasn't being used by most of the servers anyway, so it's actually scheduled for removal in the future. 
