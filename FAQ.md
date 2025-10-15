@@ -142,7 +142,7 @@ This is being done to allow things like:
 
 <br>
 
-Something like this is only possible with some permission plugins which allow the developer to interact with such "scenarios" by providing "events" for the developer to work with. Such events are present in plugins like LuckPerms and GroupManager, which is why they both are considered "supported and known" inside PAT.
+Something like this is only possible with some permission plugins which allow the developer to interact with such "scenarios" by providing "events" for the developer to work with. Such events are present in plugins like [**LuckPerms**](https://luckperms.net/) and [**GroupManager**](https://elgarl.github.io/GroupManager/), which is why they both are considered "supported and known" inside PAT.
 
 <br>
 
