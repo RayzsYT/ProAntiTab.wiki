@@ -242,8 +242,7 @@ All the other commands from the general list will be added to the player automat
 # Add all commands from a plugin
 
 To allow all commands from a plugin, simply add the following line to your list of commands in question: ``plugin=essentials``
-<br> <br>
-
+<br>
 Here an example:
 
 ```yaml
