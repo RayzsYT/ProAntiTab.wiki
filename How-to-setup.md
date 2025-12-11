@@ -9,7 +9,24 @@ Install ProAntiTab on your Spigot server.
 <br>
 Start your server and everything is done! ^^
 <br><br><br>
-# Proxy & Spigot (e.g.: Bungeecord & Spigot)
+# Proxy & Spigot (e.g.: Bungeecord/Velocity & Spigot)
+
+Installing ProAntiTab on the proxy is actually pretty easy.
+
+<br>
+
+You can just put ProAntiTab onto the plugins folder of your proxy server and be done with it. Since the proxy will then handle the tab-completion and command execution by its own completely. It will not be required to install ProAntiTab on your backend servers as well. (which would be the **official way**)
+
+<br>
+
+But installing ProAntiTab the more **official way** gives you some small benefits like having the commands auto-update live while managing PAT.
+<br>
+It also synchronized config changes from the proxy with all backend servers, making it only important to apply PAT changes on the proxy alone and not on all the backend servers as well. You can read more about all the features you gonna miss out here:
+> https://github.com/RayzsYT/ProAntiTab/wiki/FAQ#can-i-install-pat-just-on-my-proxy-server
+
+<br> <br>
+
+But if you would like to follow the more **official way** to use all of the PAT features, then follow the instructions below:
 
 **Step 1**
 <br>
@@ -43,3 +60,8 @@ Here you have to set the option "enabled" to true and insert the token you have 
 **Step 4**
 <br>
 Start all servers and everything is done! ^^
+
+<br> <br>
+
+**It is recommended to use ProAntiTab with LuckPerms on both proxy and backend with a connected database, so that PAT related permissions are all the same on all servers.** But of course this is not a must have.
+**
