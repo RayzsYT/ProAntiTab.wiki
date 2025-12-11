@@ -239,6 +239,23 @@ But in the shown example, both priorities are different. With that, the player c
 <br>
 All the other commands from the general list will be added to the player automatically of course.
 
+# Add all commands from a plugin
+
+To allow all commands from a plugin, simply add the following line to your list of commands in question: ``plugin=essentials``
+<br> <br>
+
+Here an example:
+
+```yaml
+# Allows all Essentials commands
+# except /anvil, and /gamemode is 
+# limited to only two sub-arguments
+- "plugin=essentials"
+- "!anvil"
+- "gamemode creative"
+- "gamemode survival"
+```
+
 # Use the Sub-Argument System
 
 The sub-argument system in PAT is actually quite easy to use.
