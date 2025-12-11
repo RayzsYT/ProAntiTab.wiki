@@ -64,4 +64,3 @@ Start all servers and everything is done! ^^
 <br> <br>
 
 **It is recommended to use ProAntiTab with LuckPerms on both proxy and backend with a connected database, so that PAT related permissions are all the same on all servers.** But of course this is not a must have.
-**
