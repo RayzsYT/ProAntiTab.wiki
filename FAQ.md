@@ -1,12 +1,10 @@
 # Can I install PAT just on my proxy server?  
 Actually, yes, you can. It is possible but only under specific conditions, and it's not without sacrifices.  
 <br>If you want to install ProAntiTab on your proxy server alone and not on all backend servers, you need to know this:  
-- If your proxy happens to be Bungeecord, then the sub-argument system won't filter the tab-completions. For it to work, it is required to have the backend servers connected to the proxy server using the PAT token again.
 - The "Custom-Unknown-Command" feature won't work if it's enabled on the proxy.  
 - Commands of a player will not automatically update (even after giving a permission). It is required for the player to rejoin/switch the servers, in order to update its commands. (Referring to the tab-completions only)
-<br>
 
-**But remember this:** It wasn't intended to work that way! Therefore, I cannot and won't guarantee that it's going to work!  
+Except those, everything should just work fine! ^^
 
 <br><br>  
 
