@@ -14,13 +14,13 @@ Start your server and everything is done! ^^
 Installing ProAntiTab on the proxy is actually pretty easy.
 <br>
 
-You can just put ProAntiTab onto the plugins folder of your proxy server and be done with it. Since the proxy will then handle the tab-completion and command execution by its own completely. It will not be required to install ProAntiTab on your backend servers as well. (which would be the **official way**)
+You can just put ProAntiTab onto the plugins folder of your proxy server and be done with it. Since the proxy will then handle the tab-completion and command execution by its own completely. It will **not be necessarily required** to install ProAntiTab on your backend servers as well. (which would be the **official way**)
 <br>
 
 But installing ProAntiTab the more **official way** gives you some small benefits like having the commands auto-update live while managing PAT.
 <br>
 
-It also synchronized config changes from the proxy with all backend servers, making it only important to apply PAT changes on the proxy alone and not on all the backend servers as well. You can read more about all the features you gonna miss out here:
+It also synchronizes config changes from the proxy with all backend servers, making it only important to apply PAT changes on the proxy alone and not on all the backend servers as well. You can read more about all the benefits you gonna miss out here:
 > https://github.com/RayzsYT/ProAntiTab/wiki/FAQ#can-i-install-pat-just-on-my-proxy-server
 
 <br> <br>
