@@ -122,7 +122,7 @@ But until then, perhaps avoiding it first would be the best approach. It's not m
 You have gotten the following message in your server console and wondering what it means:
 ```
 No known permissions plugin found, so some features may be disabled.
-Read more about it here: http://rayzs.de/products/proantitab/nkppf
+Read more about it here: https://rayzs.de/products/proantitab/nkppf
 ````
 
 <br>
