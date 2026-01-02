@@ -205,12 +205,27 @@ Why is that? It's because PAT groups were intentionally created to ONLY allow co
 <br>
 <br>
 ## What exactly does the priority system do?
-Allow me to explain it through a simple example.
+
+There PAT group priotiy system works as follow.
+
 <br>
-_It's actually just an answer from my [Discord](https://discord.com/channels/823248727212818452/1164728711858376774/1321153767235911760) server. xd_
+
+If a user is in multiple PAT groups with different priorities, then only the group(s) with the lowest priority number gets chosen to inherit its commands. All other groups will be ignored. 
+
+<br>
+
+The user can also inherit the commands from multiple PAT groups, if their priority numbers are all the exact low number. 
+
+<br>
+
+For example if all PAT groups there player is in are set to 1.
+
+<br>
+
+Here an example I once sent on my [Discord](https://discord.com/channels/823248727212818452/1164728711858376774/1321153767235911760) server.
 <br>
 <br>
-A player might be assigned to two groups ``verified`` and ``unverified`` for example.
+Let's say a player is given the permission for two PAT groups. (``verified`` and ``unverified``)
 <br>
 The group ``verified`` has a priority of ``1`` and the ``unverified`` group has a priority of ``2``.
 <br>
