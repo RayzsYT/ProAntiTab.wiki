@@ -208,12 +208,17 @@ Why is that? It's because PAT groups were intentionally created to ONLY allow co
 
 There PAT group priotiy system works as follow.
 <br>
+
 If a user is in multiple PAT groups with different priorities, then only the group(s) with the lowest priority number gets chosen to inherit its commands. All other groups will be ignored. 
 <br>
+
 The user can also inherit the commands from multiple PAT groups, if their priority numbers are all the exact low number. 
 <br>
+
 For example if all PAT groups there player is in are set to 1.
+
 <br>
+
 Here an example I once sent on my [Discord](https://discord.com/channels/823248727212818452/1164728711858376774/1321153767235911760) server.
 <br>
 <br>
