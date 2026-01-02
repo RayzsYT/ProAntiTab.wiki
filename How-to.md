@@ -206,7 +206,7 @@ Why is that? It's because PAT groups were intentionally created to ONLY allow co
 <br>
 ## What exactly does the priority system do?
 
-There PAT group priotiy system works as follow.
+There priority system works as follow.
 <br>
 
 If a user is in multiple PAT groups with different priorities, then only the group(s) with the lowest priority number gets chosen to inherit its commands. All other groups will be ignored. 
