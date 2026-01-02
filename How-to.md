@@ -214,7 +214,6 @@ If a user is in multiple PAT groups with different priorities, then only the gro
 
 The user can also inherit the commands from multiple PAT groups, if their priority numbers are all the exact low number. 
 <br>
-
 For example if all PAT groups there player is in are set to 1.
 
 <br>
