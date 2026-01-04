@@ -138,7 +138,7 @@ The PAT group system helps you creating entire lists of commands only certain pl
 With that, you can create completely seperate lists of commands for moderators or other ranks and give them to the player, so those players are able to use all of the commands from that PAT group.
 <br>
 
-A player can be in multiple groups, therefore allowing you to infinitely stack them as much as you like, as long the priorities of the groups the player is in are the same low priority.
+A player can be in multiple groups, therefore allowing you to infinitely stack them as much as you like, as long the priorities of the groups the player have the exact same low priority number.
 
 <br>
 
