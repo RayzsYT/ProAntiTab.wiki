@@ -170,7 +170,7 @@ This list of commands here are all the commands people with permissions of that 
 
 ## Assign a PAT group to a player
 
-In order for a player to inherit the commands from a PAT group, you simply have to give permission: ``proantitab.group.<group>``
+In order for a player to inherit the commands from a PAT group, you simply have to give the following permission: ``proantitab.group.<group>``
 
 <br>
 Example with the PAT group: examplegroup
