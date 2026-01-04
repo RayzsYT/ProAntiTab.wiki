@@ -132,14 +132,14 @@ global:
 <br><br><br>
 
 # Use the Group-System
-The group system helps you manage the plugin much easier!
+The PAT group system helps you creating entire lists of commands only certain players should be able to use.
 <br>
 
-Normally, the player requires a certain permission to bypass a blocked command, and giving the player each bypass permission by hand is a pain in the ass. xd
+With that, you can create completely seperate lists of commands for moderators or other ranks and give them to the player, so those players are able to use all of the commands from that PAT group.
 <br>
 
-The group system gives you the opportunity to put all required commands that need to be bypassed in a single group.
-Afterwards, you can just give the player the permission of this group instead of the bypass permission of this one command.
+A player can be in multiple groups, therefore allowing you to infinitely stack them as much as you like, as long the priorities of the groups the player is in are the same low priority.
+
 <br>
 
 **IMPORTANT:**
