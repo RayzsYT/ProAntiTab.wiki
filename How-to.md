@@ -134,6 +134,7 @@ global:
 # Use the Group-System
 The group system helps you manage the plugin much easier!
 <br>
+
 Normally, the player requires a certain permission to bypass a blocked command, and giving the player each bypass permission by hand is a pain in the ass. xd
 <br>
 
