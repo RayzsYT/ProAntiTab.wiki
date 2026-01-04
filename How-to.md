@@ -135,11 +135,17 @@ global:
 The group system helps you manage the plugin much easier!
 <br>
 Normally, the player requires a certain permission to bypass a blocked command, and giving the player each bypass permission by hand is a pain in the ass. xd
-
 <br>
 
 The group system gives you the opportunity to put all required commands that need to be bypassed in a single group.
 Afterwards, you can just give the player the permission of this group instead of the bypass permission of this one command.
+<br>
+
+**IMPORTANT:**
+<br>
+> **Note that PAT groups are not affected by the ``turn-blacklist-to-whitelist`` option.**
+> PAT groups are always running in **whitelist** mode and should be considered as such.
+<br>
 
 ## Create a group
 
