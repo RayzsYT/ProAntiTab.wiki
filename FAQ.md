@@ -58,7 +58,7 @@ It can only remove the already available once.
 
 # Can PAT automatically read and allow commands using LuckPerms permissions?
 
-I am going to assume that you want to allow something like ``/gm`` in PAT automatically, by only giving your player the ``essentials.gamemode``.
+I am going to assume that you want to allow something like ``/gm`` in PAT automatically, by only giving your player the ``essentials.gamemode`` permission.
 <br>
 Well, this is simply not possible for me to do. There is not way for me to get certain information out of every command and its connected permission.
 <br>
