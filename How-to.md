@@ -4,6 +4,21 @@ It might sound weird, but ProAntiTab tries to be as user-friendly as possible.
 <br><br>"Who wouldn't be? It's a lot to learn, after all!"
 <br>Well, it's actually pretty easy and self-explanatory once it's understood!
 <br>Allow me to explain how my plugin can be used and how you can customize it to your personal liking! ^^
+
+<br> <br>
+
+**Notice**:
+<br>
+
+Further in this wiki, commands will be explained in the following format: ``/(b)pat ...``.
+<br>
+This simply refers to the main command which changes depending on whether ProAntiTab is on a proxy or on a standalone Spigot server.
+<br>
+
+**(!)** On a standalone Spigot server (e.g: Spigot/Paper/Folia etc...): **/pat ...**
+<br>
+**(!)** On a proxy server (e.g: Bungeecord/Velocity): **/bpat ...**
+
 <br><br><br>
 
 # Block or whitelist commands
