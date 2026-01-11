@@ -10,14 +10,14 @@ It might sound weird, but ProAntiTab tries to be as user-friendly as possible.
 **Notice**:
 <br>
 
-Further in this wiki, commands will be explained in the following format: ``/(b)pat ...``.
+Throughout this wiki commands will be explained in the following format: ``/(b)pat ...``.
 <br>
 This simply refers to the main command which changes depending on whether ProAntiTab is on a proxy or on a standalone Spigot server.
 <br>
 
-**(!)** On a standalone Spigot server (e.g: Spigot/Paper/Folia etc...): **/pat ...**
+**(!)** On a standalone Spigot server (e.g: Spigot/Paper/Folia etc...) it's: **/pat ...**
 <br>
-**(!)** On a proxy server (e.g: Bungeecord/Velocity): **/bpat ...**
+**(!)** On a proxy server (e.g: Bungeecord/Velocity) it's: **/bpat ...**
 
 <br><br><br>
 
