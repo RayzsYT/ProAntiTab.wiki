@@ -190,14 +190,31 @@ For now, we will focus on the list of commands.
 <br>
 This list of commands here are all the commands people with permissions of that group will inherit afterwards.
 
-## Assign a PAT group to a player
+## Assign a PAT group to a player / LuckPerms group
 
 In order for a player to inherit the commands from a PAT group, you simply have to give the following permission: ``proantitab.group.<group>``
 
 <br>
-Example with the PAT group: examplegroup
+
+Example with the PAT group: ``examplegroup``
 <br>
-Required permission: proantitab.group.examplegroup
+
+Required permission: ``proantitab.group.examplegroup``
+<br>
+<br>
+
+Here are a few examples using [LuckPerms](https://luckperms.net/):
+
+> **For a certain player**: 
+> ``lp user <user> permission set proantitab.group.examplegroup``
+> <br>
+> **For an entire LuckPerms group**: 
+> ``lp group <group> permission set proantitab.group.examplegroup``
+
+<br>
+
+**Note**
+> You can assign as many PAT groups onto a player or LuckPerms group as you like.
 
 ## Add/Remove commands for PAT groups
 
@@ -215,17 +232,9 @@ groups:
     - spawn
 ```
 
-### Add commands to a group on a specific server
-The storage.yml differs from proxy and Spigot only version.
-In here, there's the same case.
-<br>
-The rest is almost exactly like in the section previously on "[Block or whitelist commands only on specific servers](https://github.com/RayzsYT/ProAntiTab/wiki/How-to#block-or-whitelist-commands-only-on-specific-servers)" just with the difference that we are actually ONLY allowing commands now.
-<br>
-This is mainly because PAT-group related commands are not depended on wether the server is running PAT on whitelist or blacklist mode.
-<br>
-Why is that? It's because PAT groups were intentionally created to ONLY allow commands for players. ^^
 <br>
 <br>
+
 ## What exactly does the priority system do?
 
 There priority system works as follow.
