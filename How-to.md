@@ -348,7 +348,7 @@ groups:
 
 <br>
 
-Now let us extract all non-colon essentials commands inside the ``global`` section of PAT:
+Now let us extract all non-colon Essentials commands inside the ``global`` section of PAT:
 <br>
 ``/(b)pat extract Essentials`` or ``/(b)pat extract Essentials no-colon``
 <br>
