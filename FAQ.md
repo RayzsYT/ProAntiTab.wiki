@@ -1,10 +1,10 @@
 # Can I install PAT just on my proxy server?  
-Actually, yes, you can. It is possible but only under specific conditions, and it's not without sacrifices.  
-<br>If you want to install ProAntiTab on your proxy server alone and not on all backend servers, you need to know this:  
+Yes you can. Though it might decrease the amount of features PAT has to offer. But only by a tiny bit.  
+<br>Those are the draw backs:  
 - The "Custom-Unknown-Command" feature won't work if it's enabled on the proxy.  
 - Commands of a player will not automatically update (even after giving a permission). It is required for the player to rejoin/switch the servers, in order to update its commands. (Referring to the tab-completions only)
 
-Except those, everything should just work fine! ^^
+Except those, everything will just work fine! ^^
 
 <br><br>  
 
