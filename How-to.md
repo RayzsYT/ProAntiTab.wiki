@@ -306,9 +306,14 @@ If you want to write all commands from a plugin into your storage.yml automatica
 <br>
 
 The syntax for this command is as follow: 
+<br>
+
 ``/(b)pat extract (plugin) <mode>``
+<br>
 or if you want to write the commands inside a group:
+<br>
 ``/(b)pat extract (plugin) (group) <mode>``
+<br>
 
 The `mode` consist of three types you can choose from. 
 ```yaml
