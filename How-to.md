@@ -323,11 +323,43 @@ The **mode** does not necessarily have to be written out. Writing no mode will c
 Let's make an example where we want to extract all **non-colon** WorldEdit commands inside a PAT group called **builder**:
 <br>
 ``/(b)pat extract WorldEdit builder`` or ``/(b)pat extract WorldEdit builder no-colon``
+<br>
+
+With that, our storage.yml will change as follow:
+```yaml
+# This is just an example.
+global:
+  commands:
+    ...
+groups:
+  builder:
+    priority: 1
+    commands:
+      - /wand
+      - /pos1
+      ... etc ...
+```
+  
 
 <br>
 
 Now let us extract all non-colon essentials commands inside the ``global`` section of PAT:
+<br>
 ``/(b)pat extract Essentials`` or ``/(b)pat extract Essentials no-colon``
+<br>
+
+With that, our storage.yml will change as follow:
+```yaml
+# This is just an example.
+global:
+  commands:
+    - spawn
+    - home
+    - ehome
+    ... etc ...
+groups:
+  ...
+```
 
 # Use the Sub-Argument System
 
