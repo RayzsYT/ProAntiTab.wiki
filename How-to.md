@@ -325,35 +325,33 @@ Here's a list of them:
 Here are a few examples:
 <br>
 
-**/tpa <player>**:
+Allow **/tpa <player>** with online players only:
 ```yaml
 - tpa %online_players%
 ```
 <br>
 
-Allows **/help Minecraft** but blocks **/help**:
+Allow **/help Minecraft** but block **/help**:
 ```yaml
 - help -_
 - help Minecraft
 ```
 <br>
 
-**/pay <numbers>**:
+Allow **/pay <numbers>** only with actual numbers:
 ```yaml
 - pay %numbers%
 ```
 <br>
 
-**/system gui <NOTHNG_AFTERWARDS>**: (Allows `/system gui` but not `/system gui xyz`)
+Allow **/system gui** but blocks **/system gui <anything-after>**
 ```yaml
 - system gui _-
 ```
 
-# Make a command executable / tab-completable only
+# Make a command executable only:
 
-## Make a command executable only:
-
-If you wish to make a command only executable, then you can use the `[CMD]` variable.
+If you wish to make a command only executable, then just add the `[CMD]` prefix to your command.
 <br>
 
 Example with **/cmi tpa**:
@@ -361,9 +359,9 @@ Example with **/cmi tpa**:
 - "[CMD]cmi tpa"
 ```
 
-## Make a command tab-completable only:
+# Make a command tab-completable only:
 
-If you wish to make a command only tab-completable, then you can use the `[TAB]` variable.
+If you wish to make a command only tab-completable, then just add the `[TAB]` prefix to your command.
 <br>
 
 Example with **/cmi tpa**:
