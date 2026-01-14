@@ -412,7 +412,7 @@ Allow **/pay <numbers>** only with actual numbers:
 ```
 <br>
 
-Allow **/system gui** but blocks **/system gui <anything-after>**
+Allow **/system gui** but blocks **/system gui (anything-after)**
 ```yaml
 - system gui _-
 ```
