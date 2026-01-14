@@ -302,7 +302,7 @@ Here an example:
 
 The sub-argument system in PAT is actually quite easy to use.
 <br>
-Let's say you want to allow a command something like `/help Minecraft` only, then it would look like this:
+Let's say you want to allow a command something like `/help Minecraft` and `/help Minecraft <anything-after>` only, then it would look like this:
 ```yaml
 global:
   commands:
@@ -348,6 +348,11 @@ Allow **/system gui** but blocks **/system gui <anything-after>**
 ```yaml
 - system gui _-
 ```
+
+<br>
+
+**Note**
+> It's not required to use those `variables`. It's only for those who would like to control their sub-arguments in a bit more directed way.
 
 # Make a command executable only:
 
