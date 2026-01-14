@@ -298,6 +298,37 @@ Here an example:
 - "gamemode survival"
 ```
 
+<br> <br>
+
+# Write all commands from a plugin into the storage.yml automatically
+
+If you want to write all commands from a plugin into your storage.yml automatically, then you can use the ``extract`` command.
+<br>
+
+The syntax for this command is as follow: 
+``/(b)pat extract (plugin) <mode>``
+or if you want to write the commands inside a group:
+``/(b)pat extract (plugin) (group) <mode>``
+
+The `mode` consist of three types you can choose from. 
+```yaml
+only-colon: Only all plugin:command commands. (e.g: essentials:spawn)
+no-colon: All non-colon commands. (e.g: spawn)
+both: Includes both colon and non-colon commands.
+```
+
+The **mode** does not necessarily have to be written out. Writing no mode will choose ``no-colon`` automatically.
+<br>
+
+Let's make an example where we want to extract all **non-colon** WorldEdit commands inside a PAT group called **builder**:
+<br>
+``/(b)pat extract WorldEdit builder`` or ``/(b)pat extract WorldEdit builder no-colon``
+
+<br>
+
+Now let us extract all non-colon essentials commands inside the ``global`` section of PAT:
+``/(b)pat extract Essentials`` or ``/(b)pat extract Essentials no-colon``
+
 # Use the Sub-Argument System
 
 The sub-argument system in PAT is actually quite easy to use.
