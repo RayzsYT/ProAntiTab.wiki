@@ -322,7 +322,7 @@ no-colon: All non-colon commands. (e.g: spawn)
 both: Includes both colon and non-colon commands.
 ```
 
-The **mode** does not necessarily have to be written out. Writing no mode will choose ``no-colon`` automatically.
+The **mode** does not necessarily have to be written out. Writing no mode will choose ``no-colon`` by default.
 <br>
 
 Let's make an example where we want to extract all **non-colon** WorldEdit commands inside a PAT group called **builder**:
