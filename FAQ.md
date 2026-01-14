@@ -56,6 +56,38 @@ It can only remove the already available once.
 
 <br><br>  
 
+# How to remove this "Confirm Command Execution" popup?
+
+Let's say you have a command like ``/profile`` which should only be executable but not tab-completable, thus having it written like this inside your storage.yml:
+```yaml
+global:
+  commands:
+    - "[CMD]profile"
+```
+<br>
+
+Now you wanted to execute the command by clicking on a chat message and receive this sorta "warning popup" instead.
+<br>
+**But what exactly is this and why does it pop up?**
+
+<br>
+
+Well to keep it short, this is an issue with Minecraft 1.21+ itself and has been introduced as a security measurement.
+<br>
+This appears only if the client tries to executes a command by clicking on a chat message or book text.
+<br>
+
+If the command which is executed does not have a tab-completion, the client interprets it as a security risk and asks for confirmation from the user, displaying this warning popup.
+<br>
+
+This is unfortunately something which cannot be fixed from the server side and really is a client thing.
+<br>
+
+In order to get rid of the warning entirely, you would have to allow the tab-completion of this command.
+<br>
+
+<br><br>  
+
 # Can PAT automatically read and allow commands using LuckPerms permissions?
 
 I am going to assume that you want to allow something like ``/gm`` in PAT automatically, by only giving your player the ``essentials.gamemode`` permission.
