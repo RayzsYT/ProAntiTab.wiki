@@ -106,9 +106,40 @@ So to put it shortly: Nope, it's unfortunately impossible to make.
 
 # Why do my PAT group commands not work?
 
-Well, in general you have to make sure that the user actually has the permission for this group. Here I'm referring to the `proantitab.group.<group>` permission.
-<br><br>
-But let's say you've already done that. Let's say your storage.yml looks like this:
+This can have multiple reasons actually:
+<br> <br>
+
+**Reason 1:** Missing PAT group permission.
+<br>
+
+Ensure that your user/group actually has the ``proantitab.group.<group>`` permission.
+<br>
+Also make sure to **not** use any LuckPerms contexts while giving a PAT related permission.
+<br>
+> If you want to give a PAT related permission with a LuckPerms context, then you must either have enabled the option ``update-groups-per-world`` (on Bukkit/Spigot) or ``update-groups-per-server`` (on Proxy). Only then you can give PAT related permissions with LuckPerms contexts. This has been made on purpose, since enabling it by default might cause performance issues on servers with a higher player count. (500+ actively switching worlds/servers)
+
+<br> <br>
+
+**Reason 2:** Missing the actual permission of the command.
+<br>
+
+Ensure that your user/group actually has the necessary permission to use the command.
+<br>
+For example, if you've whitelisted the ``/fly`` command from Essentials, then also make sure to actually give the required ``essentials.fly`` permission.
+
+<br>
+
+Small pro tip:
+> You can easily check this by executing the command. If you don't get the blocked-message you've set inside PAT, then it is from the plugin where the command is from and not related to PAT. This can either be related to a missing permission or something else.
+
+You can read more about it [here](https://github.com/RayzsYT/ProAntiTab/wiki/FAQ#why-do-i-not-have-the-permission-to-execute-a-command).
+
+<br> <br>
+
+**Reason 3:** Wrong setup of group priorities.
+<br>
+
+Let's say your storage.yml looks like this:
 ```yaml
 etc . . .
 groups:
@@ -122,13 +153,17 @@ groups:
       - ban
       - kick
 ``` 
-and you have both the ``proantitab.group.admin`` and ``proantitab.group.moderator`` permission.
+In this shown example the ``admin`` group has a priority of **1** and the ``moderator`` group a priority of **2**.
+<br>
+
+Let's also say that you have both the ``proantitab.group.admin`` and ``proantitab.group.moderator`` permission.
 <br>
 Then according to the way the [priority system](https://github.com/RayzsYT/ProAntiTab/wiki/How-to#what-exactly-does-the-priority-system-do) acts, you can **only** use ``/tell`` and ``msg``, but would be unable to use ``ban`` and ``kick``.
+<br>
 
+For an easy and simple solution just set **all** group priorities to **1**.
 <br>
-For an easy and simple solution, just set all group priorities to *1*.
-<br>
+
 Once you understood how the group priority system was actually meant to work, you can use it again.
 
 ```yaml
