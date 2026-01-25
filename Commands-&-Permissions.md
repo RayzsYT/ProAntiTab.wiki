@@ -1,6 +1,6 @@
 Here's an entire table of all available PAT commands, their syntax, and permissions.
 
-<br> <br>
+<br>
 
 **<...>** = Optional | **(...)** = Required
 
