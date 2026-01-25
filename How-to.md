@@ -231,6 +231,18 @@ groups:
     commands:
     - spawn
 ```
+We can also add commands with sub-arguments in-game by executing ``/(b)pat add/rm "... ..." <group>``.
+<br>
+
+For example, if we were to execute ``/(b)pat add "help Minecraft" testgroup``, then our storage.yml would change as follow:
+```yaml
+groups:
+  testgroup:
+    priority: 1
+    commands:
+    - spawn
+    - help Minecraft
+```
 
 <br>
 <br>
