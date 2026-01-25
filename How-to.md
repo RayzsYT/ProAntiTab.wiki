@@ -39,11 +39,7 @@ Knowing this, we can go to the next step.
 ```yaml
 global:
   commands:
-    - pl
-    - plugins
-    - ver
-    - version
-    - icanhasbukkit
+    - spawn
 ```
 The commands listed here are affected by the BLACKLIST and WHITELIST modes.
 <br>If the WHITELIST mode is active, only the commands listed here will be accessible to players.
@@ -55,7 +51,14 @@ To put a command to that list you have two options:
 <br>**Option 1:**
 <br>Use the in-game commands.
 <br>Just type ``/(b)pat add (command)`` to add a command to the list or ``/(b)pat rem (command)`` to remove a command from the list.
-<br>You can also clear the entire list with ``/(b)pat clear``, which empties it completely.
+<br>
+
+You can also add commands with sub-arguments. Just type ``/(b)pat add/rm "... ..." <group>``.
+<br>
+For example: ``/pat add "help Minecraft"``.
+<br>
+
+And at last, you can clear the entire list using ``/(b)pat clear <group>``.
 <br>
 
 <br>**Option 2:** 
@@ -231,10 +234,11 @@ groups:
     commands:
     - spawn
 ```
-We can also add commands with sub-arguments in-game by executing ``/(b)pat add/rm "... ..." <group>``.
 <br>
 
-For example, if we were to execute ``/(b)pat add "help Minecraft" testgroup``, then our storage.yml would change as follow:
+We can also add commands with sub-arguments in-game by executing ``/(b)pat add/rm "... ..." <group>``.
+<br>
+For example if we were to execute ``/(b)pat add "help Minecraft" testgroup``, then our storage.yml would change as follow:
 ```yaml
 groups:
   testgroup:
