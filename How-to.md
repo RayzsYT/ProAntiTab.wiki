@@ -438,7 +438,7 @@ Allow **/system gui** but blocks **/system gui (anything-after)**
 **Note**
 > It's not required to use those `variables`. It's only for those who would like to control their sub-arguments in a bit more directed way.
 
-# Make a command executable only:
+# Make a command executable only
 
 If you wish to make a command only executable, then just add the `[CMD]` prefix to your command.
 <br>
@@ -448,7 +448,7 @@ Example with **/cmi tpa**:
 - "[CMD]cmi tpa"
 ```
 
-# Make a command tab-completable only:
+# Make a command tab-completable only
 
 If you wish to make a command only tab-completable, then just add the `[TAB]` prefix to your command.
 <br>
