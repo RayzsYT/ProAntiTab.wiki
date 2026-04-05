@@ -66,7 +66,7 @@ global:
 ```
 <br>
 
-Now you wanted to execute the command by clicking on a chat message and receive this sorta "warning popup" instead.
+Now you wanted to execute the command by clicking on a chat message and receive this "warning popup" instead.
 <br>
 **But what exactly is this and why does it pop up?**
 
@@ -74,7 +74,7 @@ Now you wanted to execute the command by clicking on a chat message and receive 
 
 Well to keep it short, this is an issue with Minecraft 1.21+ itself and has been introduced as a security measurement.
 <br>
-This appears only if the client tries to executes a command by clicking on a chat message or book text.
+This appears only if the client tries to execute a command by clicking on a chat message or book text.
 <br>
 
 If the command which is executed does not have a tab-completion, the client interprets it as a security risk and asks for confirmation from the user, displaying this warning popup.
@@ -85,6 +85,18 @@ This is unfortunately something which cannot be fixed from the server side and r
 
 In order to get rid of the warning entirely, you would have to allow the tab-completion of this command.
 <br>
+
+So either: ```yaml
+global:
+  commands:
+    - "[CMD]profile"
+    - "[TAB]profile"
+```
+Or just: ```yaml
+global:
+  commands:
+    - profile
+```
 
 <br><br>  
 
