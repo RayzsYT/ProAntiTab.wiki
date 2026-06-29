@@ -248,3 +248,49 @@ Well, this just means that PAT cannot do the things explained above. Here is a l
 > if PAT isn't able to fetch all PAT related permissions in advance, which is why it's simply disabled.
 
 **PS**: This feature wasn't being used by most of the servers anyway, so it's actually scheduled for removal in the future. 
+
+<br>
+<br>
+
+# Player kicked after failed injection
+
+If you're reading this, you probably here because some of your players can't join your server because they are being kicked by PAT.
+<br>
+
+**Why is that**?
+Well, in order to prevent any chances that someone might have bypassed PATs filter and now can use exploits to see all your plugins, players where the injection failed are being kicked from the server. Of course, PAT attempts to inject into a player twice. Once the second injection attempt failed aswell, the player is kicked from the server.
+
+<br>
+
+**What could be the reason?**
+<br>
+Most common reasons why this could happen are:
+
+- **Unsupported server software.** Maybe an unsupported/broken fork, or a version of Minecraft which isn't supported yet.
+- **Another plugin intervience.** In case some other plugin does something to the player pipeline which destroys or fully rewrites it. There are no plugin that do such things though fortunately, so this is very unlikely.
+- **The kicked player is a fake/spoofed player**. Each plugins creates such fake players differently, missing certain parts which PAT requires in order to  inject into the player. 
+
+<br>
+
+**Can I fix this?**
+<br>
+Yea sure you can. Here are the fixes for each of the above mentioned points.
+
+<br>
+
+> **Unsupported server software:**
+> <br>
+> Upgrade to a supported server software/version of Minecraft. Or contact me on Discord to ask if I could implement special support for it.
+<br>
+
+> **Another plugin intervience:**
+> <br>
+> Try to remove all plugins from your server except PAT and load the plugins one-by-one and see when it starts to kick you. You can then either remove/replace this plugin causing it, or contact me on Discord to ask for help.
+<br>
+
+> **The kicked player is a fake/spoofed player:**
+> <br>
+> Inside your PAT config.yml is a section called [`injection-failed`](https://github.com/RayzsYT/ProAntiTab/blob/main/src/main/resources/files/bukkit-config.yml#L226). Go there and set [`kick-on-failure`](https://github.com/RayzsYT/ProAntiTab/blob/main/src/main/resources/files/bukkit-config.yml#L227) to **false**. This will prevent your players from getting kicked after PAT failed to inject into the player. This includes fake players, thus allowing them to join.
+> <br>
+> <br>
+> **Why do we need to disable it entirely just for fake players to join?** Well, you see the way fake players are created variates in each plugin. This also changes the part which is missing for PAT to work with. Some spoofer/fakeplayer plugins offer an API or some other identification to identify fake players from real ones. However, most do not have this, and I can't implement a way to skip those fake players otherwise.
