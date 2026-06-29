@@ -296,4 +296,4 @@ Yea sure you can. Here are the fixes for each of the above mentioned points.
 > **Why do we need to disable it entirely just for fake players to join?** Well, you see the way fake players are created variates in each plugin. This also changes the part which is missing for PAT to work with. Some spoofer/fakeplayer plugins offer an API or some other identification to identify fake players from real ones. However, most do not have this, and I can't implement a way to skip those fake players otherwise.
 > <br>
 > <br>
-> **Can I ask for this plugin to be supported in PAT?** Of course you can. Just contact me on Discord and lemme know what plugin it is and where I can find it's API. I'll then implement the support specially for it in the next update.
+> **Can I ask for this plugin to be supported in PAT?** Of course you can. Just contact me on Discord and lemme know what plugin it is and where I can find it's API. I'll then implement the support specially for it in the next update if it's possible.
